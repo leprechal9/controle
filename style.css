@@ -1,0 +1,135 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #3f4044, #e9e3f0);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.form-container {
+  background: #ffffffdd;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  max-width: 450px;
+  width: 100%;
+}
+
+.form-container label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #4a4a4a;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 8px #667eeaaa;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #237e32;
+  border: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 6px 12px rgba(102,126,234,0.4);
+  margin-bottom: 12px;
+}
+
+button:hover {
+  background-color: #5a6dd7;
+  box-shadow: 0 8px 20px rgba(90,109,215,0.6);
+}
+
+/* Tabela */
+#tabela {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 800px;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+#tabela thead tr {
+  background: #9a9a9e;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 15px 15px 0 0;
+}
+
+#tabela thead th {
+  padding: 14px 10px;
+  font-size: 1rem;
+}
+
+#tabela tbody tr {
+  background: #ffffffdd;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+#tabela tbody tr:hover {
+  background-color: #e0e7ffdd;
+}
+
+#tabela tbody td {
+  padding: 14px 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #444;
+  border: none;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 20px;
+  }
+  button {
+    font-size: 1rem;
+  }
+  #tabela {
+    max-width: 100%;
+  }
+  #tabela thead th, #tabela tbody td {
+    font-size: 0.9rem;
+    padding: 10px 6px;
+  }
+}
